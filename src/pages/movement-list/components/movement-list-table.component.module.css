@@ -9,7 +9,7 @@
 
 .header-table {
   display: grid;
-  grid-template-columns: 12% 12% 1fr 15% 18%;
+  grid-template-columns: 15% 20% 1fr 15% 25%;
   gap: 1px;
 }
 
@@ -19,10 +19,6 @@
   background-color: var(--table-header-background-color);
   font-size: var(--table-header-font-size);
   font-weight: var(--table-header-font-weight);
-}
-
-.align-right {
-  text-align: right;
 }
 
 .empty-message {

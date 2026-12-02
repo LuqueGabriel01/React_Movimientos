@@ -1,6 +1,5 @@
 import React from "react";
 import { AccountSummaryVm } from "../movement-list.vm";
-import { formatCurrency } from "../movement-list.format";
 import classes from "./account-summary.component.module.css";
 
 interface Props {
@@ -12,20 +11,8 @@ export const AccountSummaryComponent: React.FC<Props> = (props) => {
 
   return (
     <section className={classes.root}>
-      <div className={classes.accountData}>
-        <p>
-          <span className={classes.label}>Alias:</span> {account.alias}
-        </p>
-        <p>
-          <span className={classes.label}>IBAN:</span> {account.iban}
-        </p>
-      </div>
-      <div className={classes.balanceBox}>
-        <span className={classes.balanceLabel}>SALDO DISPONIBLE</span>
-        <span className={classes.balanceValue}>
-          {formatCurrency(account.balance)}
-        </span>
-      </div>
+      <p>Alias: {account.alias}</p>
+      <p>IBAN: {account.iban}</p>
     </section>
   );
 };

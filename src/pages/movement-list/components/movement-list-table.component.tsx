@@ -17,12 +17,8 @@ export const MovementListTableComponent: React.FC<Props> = (props) => {
           <span className={classes.headerCell}>FECHA</span>
           <span className={classes.headerCell}>FECHA VALOR</span>
           <span className={classes.headerCell}>DESCRIPCIÓN</span>
-          <span className={`${classes.headerCell} ${classes.alignRight}`}>
-            IMPORTE
-          </span>
-          <span className={`${classes.headerCell} ${classes.alignRight}`}>
-            SALDO DISPONIBLE
-          </span>
+          <span className={classes.headerCell}>IMPORTE</span>
+          <span className={classes.headerCell}>SALDO DISPONIBLE</span>
         </div>
 
         {movementList.map((movement) => (

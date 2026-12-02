@@ -11,6 +11,7 @@ import {
   mapAccountFromApiToVm,
   mapMovementListFromApiToVm,
 } from "./movement-list.mapper";
+import { formatCurrency } from "./movement-list.format";
 import {
   AccountSummaryComponent,
   MovementListTableComponent,
@@ -48,6 +49,12 @@ export const MovementListPage: React.FC = () => {
       <div className={classes.root}>
         <div className={classes.headerContainer}>
           <h1>Saldos y Últimos movimientos</h1>
+          <div className={classes.balanceBox}>
+            <span className={classes.balanceLabel}>SALDO DISPONIBLE</span>
+            <span className={classes.balanceValue}>
+              {formatCurrency(account.balance)}
+            </span>
+          </div>
         </div>
         <AccountSummaryComponent account={account} />
         <MovementListTableComponent movementList={movementList} />

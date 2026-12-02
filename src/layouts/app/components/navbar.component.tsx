@@ -21,6 +21,23 @@ export const NavbarComponent: React.FC = () => {
         </li>
         <li
           className={
+            pathname.startsWith(routesPrefixes.movements)
+              ? classes.selected
+              : ""
+          }
+        >
+          <Link
+            to={
+              pathname.startsWith(routesPrefixes.movements)
+                ? pathname
+                : appRoutes.accountList
+            }
+          >
+            Movimientos
+          </Link>
+        </li>
+        <li
+          className={
             pathname.startsWith(routesPrefixes.transfer) ? classes.selected : ""
           }
         >

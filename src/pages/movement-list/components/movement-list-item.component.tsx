@@ -18,7 +18,7 @@ export const MovementListItemComponent: React.FC<Props> = (props) => {
       </span>
       <span className={classes.dataCell}>{movement.description}</span>
       <span
-        className={`${classes.dataCell} ${classes.alignRight} ${classes.bold} ${
+        className={`${classes.dataCell} ${classes.alignRight} ${
           movement.amount < 0 ? classes.negative : ""
         }`}
       >
