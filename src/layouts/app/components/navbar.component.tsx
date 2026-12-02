@@ -12,7 +12,8 @@ export const NavbarComponent: React.FC = () => {
       <ul className={classes.list}>
         <li
           className={
-            pathname.startsWith(routesPrefixes.accountList)
+            pathname.startsWith(routesPrefixes.accountList) ||
+            pathname === appRoutes.createAccount
               ? classes.selected
               : ""
           }

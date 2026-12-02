@@ -1,0 +1,70 @@
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  column-gap: 20px;
+  row-gap: 10px;
+  align-items: start;
+  padding: 50px 0 40px;
+}
+
+.label {
+  justify-self: end;
+  padding-top: 8px;
+  color: var(--secondary_color);
+}
+
+.select {
+  width: 220px;
+  padding: 8px 10px;
+  border-radius: var(--element-radius);
+  border: 1px solid #777;
+  cursor: pointer;
+}
+
+.input {
+  width: 215px;
+  margin-bottom: 0;
+}
+
+.input-error {
+  border-color: var(--error_color);
+}
+
+.error {
+  color: var(--error_color);
+  font-size: 0.9em;
+  margin-top: 5px;
+}
+
+.footer {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  column-gap: 20px;
+  padding-top: 12px;
+  border-top: 1px solid var(--secondary_color);
+}
+
+.btn-save {
+  grid-column: 2;
+  justify-self: start;
+}
+
+@media screen and (max-width: 600px) {
+  .fields,
+  .footer {
+    grid-template-columns: 1fr;
+  }
+
+  .label {
+    justify-self: start;
+  }
+
+  .btn-save {
+    grid-column: 1;
+  }
+}
